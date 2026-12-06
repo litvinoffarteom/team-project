@@ -9,3 +9,4 @@
 ## Сборка и запуск
 cmake -S . -B build
 cmake --build build
+
